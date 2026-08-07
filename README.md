@@ -1,9 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1a1a1a&height=220&section=header&text=Arvind%20Verma%20%E2%9A%A1&fontSize=70&fontColor=FFD700&animation=twinkling&fontAlignY=35&desc=%F0%9F%90%89%20Software%20Engineer%20%E2%80%A2%20Full-Stack%20%26%20Mobile%20Architect&descSize=19&descAlignY=62" width="100%" />
+  <img src="./banner.png" alt="Arvind Verma - Code. Build. Deploy. Repeat." width="100%" />
 
-  <br />
-
-  <h1>🐉 Powering Next-Gen Software Architectures ⚡</h1>
+  <br /><br />
 
   <p>
     <a href="https://www.linkedin.com/in/arvind-verma-381290292/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
