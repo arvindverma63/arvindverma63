@@ -43,8 +43,7 @@
 ### 📊 Battle Stats & Activity Aura
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=arvindverma63&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF8C00&icon_color=00E5FF" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arvindverma63&layout=compact&theme=tokyonight&hide_border=true&title_color=FF8C00" width="48%" />
+  <img src="./stats_banner.png" alt="Arvind Verma 16-Bit Battle Stats" width="100%" />
 </div>
 
 <br />
